@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Lap trinh C\\Bai7-4\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9D89F090-787D-4477-AFD2-5B05B118B2BA}|Bai7-4\\Bai7-4.vcxproj|C:\\Lap trinh C\\Bai7-4\\Bai7-4\\bai4.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{9D89F090-787D-4477-AFD2-5B05B118B2BA}|Bai7-4\\Bai7-4.vcxproj|solutionrelative:Bai7-4\\bai4.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "bai4.cpp",
+              "DocumentMoniker": "C:\\Lap trinh C\\Bai7-4\\Bai7-4\\bai4.cpp",
+              "RelativeDocumentMoniker": "Bai7-4\\bai4.cpp",
+              "ToolTip": "C:\\Lap trinh C\\Bai7-4\\Bai7-4\\bai4.cpp",
+              "RelativeToolTip": "Bai7-4\\bai4.cpp",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAACAAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-02-19T11:16:01.311Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

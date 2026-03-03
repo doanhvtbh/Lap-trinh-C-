@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Lap trinh C\\Chuong7\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C1706E50-D52C-471B-A342-A2028EAE976C}|Chuong7\\Chuong7.vcxproj|C:\\Lap trinh C\\Chuong7\\Chuong7\\Demo.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C1706E50-D52C-471B-A342-A2028EAE976C}|Chuong7\\Chuong7.vcxproj|solutionrelative:Chuong7\\Demo.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Demo.cpp",
+              "DocumentMoniker": "C:\\Lap trinh C\\Chuong7\\Chuong7\\Demo.cpp",
+              "RelativeDocumentMoniker": "Chuong7\\Demo.cpp",
+              "ToolTip": "C:\\Lap trinh C\\Chuong7\\Chuong7\\Demo.cpp",
+              "RelativeToolTip": "Chuong7\\Demo.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-02-19T11:34:06.008Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
